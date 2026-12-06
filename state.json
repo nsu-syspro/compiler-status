@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T20:04:00+00:00",
+  "generated": "2026-12-06T20:04:08+00:00",
   "repo": "nsu-syspro/compiler-status",
   "nodes": [
     {
@@ -1295,6 +1295,32 @@
       "issue_state": "OPEN"
     },
     {
+      "issue": 45,
+      "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/45",
+      "issue_title": "Submission: grammar 4",
+      "author": "EugeneKornev",
+      "student": "Корнев Евгений Георгиевич",
+      "node": "g4",
+      "node_valid": true,
+      "pr": {
+        "owner": "EugeneKornev",
+        "repo": "compiler-base",
+        "number": 4,
+        "url": "https://github.com/EugeneKornev/compiler-base/pull/4"
+      },
+      "state": "open",
+      "state_source": "default",
+      "teacher_review": null,
+      "labels": [
+        "submitted"
+      ],
+      "identity_ok": true,
+      "problems": [],
+      "created_at": "2026-12-06T10:24:37Z",
+      "updated_at": "2026-12-06T10:24:47Z",
+      "issue_state": "OPEN"
+    },
+    {
       "issue": 44,
       "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/44",
       "issue_title": "Submission: grammar 4",
@@ -1318,6 +1344,32 @@
       "problems": [],
       "created_at": "2026-11-30T13:56:47Z",
       "updated_at": "2026-11-30T13:57:02Z",
+      "issue_state": "OPEN"
+    },
+    {
+      "issue": 46,
+      "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/46",
+      "issue_title": "Submission: Grammar 4",
+      "author": "mardaruin",
+      "student": "Рудометова Марина Сергеевна",
+      "node": "g4",
+      "node_valid": true,
+      "pr": {
+        "owner": "mardaruin",
+        "repo": "nsu-syspro-compiler",
+        "number": 4,
+        "url": "https://github.com/mardaruin/nsu-syspro-compiler/pull/4"
+      },
+      "state": "open",
+      "state_source": "default",
+      "teacher_review": null,
+      "labels": [
+        "submitted"
+      ],
+      "identity_ok": true,
+      "problems": [],
+      "created_at": "2026-12-06T12:05:35Z",
+      "updated_at": "2026-12-06T12:05:48Z",
       "issue_state": "OPEN"
     }
   ],
@@ -1420,6 +1472,12 @@
     },
     "rostyanyandexlyceumcheeeeck": {},
     "eugenekornev": {
+      "g4": {
+        "state": "open",
+        "issue": 45,
+        "pr_url": "https://github.com/EugeneKornev/compiler-base/pull/4",
+        "via_review": false
+      },
       "g3": {
         "state": "open",
         "issue": 38,
@@ -1485,6 +1543,12 @@
       }
     },
     "mardaruin": {
+      "g4": {
+        "state": "open",
+        "issue": 46,
+        "pr_url": "https://github.com/mardaruin/nsu-syspro-compiler/pull/4",
+        "via_review": false
+      },
       "g3": {
         "state": "open",
         "issue": 39,
@@ -1541,14 +1605,14 @@
         "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/1",
         "via_review": false
       },
-      "g1-lexer": {
+      "g1-parser": {
         "state": "accepted",
         "issue": 27,
         "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/3",
         "via": "g3",
         "via_review": false
       },
-      "g1-parser": {
+      "g1-lexer": {
         "state": "accepted",
         "issue": 27,
         "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/3",
