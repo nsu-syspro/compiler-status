@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T20:04:08+00:00",
+  "generated": "2026-12-07T20:04:47+00:00",
   "repo": "nsu-syspro/compiler-status",
   "nodes": [
     {
@@ -1321,6 +1321,84 @@
       "issue_state": "OPEN"
     },
     {
+      "issue": 48,
+      "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/48",
+      "issue_title": "Submission: grammar 4",
+      "author": "NekrodNIK",
+      "student": "Попов Никита Андреевич",
+      "node": "g4",
+      "node_valid": true,
+      "pr": {
+        "owner": "NekrodNIK",
+        "repo": "splc",
+        "number": 5,
+        "url": "https://github.com/NekrodNIK/splc/pull/5"
+      },
+      "state": "open",
+      "state_source": "default",
+      "teacher_review": null,
+      "labels": [
+        "submitted"
+      ],
+      "identity_ok": true,
+      "problems": [],
+      "created_at": "2026-12-07T13:35:11Z",
+      "updated_at": "2026-12-07T13:35:25Z",
+      "issue_state": "OPEN"
+    },
+    {
+      "issue": 47,
+      "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/47",
+      "issue_title": "Submission: Grammar 4",
+      "author": "Trinity-142",
+      "student": "Шарапов Никита Борисович",
+      "node": "g4",
+      "node_valid": true,
+      "pr": {
+        "owner": "Trinity-142",
+        "repo": "syspro-compiler",
+        "number": 7,
+        "url": "https://github.com/Trinity-142/syspro-compiler/pull/7"
+      },
+      "state": "open",
+      "state_source": "default",
+      "teacher_review": null,
+      "labels": [
+        "submitted"
+      ],
+      "identity_ok": true,
+      "problems": [],
+      "created_at": "2026-12-07T11:20:01Z",
+      "updated_at": "2026-12-07T11:20:28Z",
+      "issue_state": "OPEN"
+    },
+    {
+      "issue": 49,
+      "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/49",
+      "issue_title": "Submission: g4",
+      "author": "bblcs",
+      "student": "Горлач Андрей Викторович",
+      "node": "g4",
+      "node_valid": true,
+      "pr": {
+        "owner": "bblcs",
+        "repo": "sysploc",
+        "number": 6,
+        "url": "https://github.com/bblcs/sysploc/pull/6"
+      },
+      "state": "open",
+      "state_source": "default",
+      "teacher_review": null,
+      "labels": [
+        "submitted"
+      ],
+      "identity_ok": true,
+      "problems": [],
+      "created_at": "2026-12-07T15:54:50Z",
+      "updated_at": "2026-12-07T15:55:04Z",
+      "issue_state": "OPEN"
+    },
+    {
       "issue": 44,
       "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/44",
       "issue_title": "Submission: grammar 4",
@@ -1407,6 +1485,12 @@
       }
     },
     "bblcs": {
+      "g4": {
+        "state": "open",
+        "issue": 49,
+        "pr_url": "https://github.com/bblcs/sysploc/pull/6",
+        "via_review": false
+      },
       "g3": {
         "state": "open",
         "issue": 42,
@@ -1510,6 +1594,12 @@
       }
     },
     "nekrodnik": {
+      "g4": {
+        "state": "open",
+        "issue": 48,
+        "pr_url": "https://github.com/NekrodNIK/splc/pull/5",
+        "via_review": false
+      },
       "g3": {
         "state": "open",
         "issue": 37,
@@ -1621,6 +1711,12 @@
       }
     },
     "trinity-142": {
+      "g4": {
+        "state": "open",
+        "issue": 47,
+        "pr_url": "https://github.com/Trinity-142/syspro-compiler/pull/7",
+        "via_review": false
+      },
       "g3": {
         "state": "open",
         "issue": 40,
