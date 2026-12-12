@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T20:05:49+00:00",
+  "generated": "2026-12-12T20:04:59+00:00",
   "repo": "nsu-syspro/compiler-status",
   "nodes": [
     {
@@ -1099,17 +1099,18 @@
         "number": 6,
         "url": "https://github.com/Kaban41k/syspro-compiler/pull/6"
       },
-      "state": "open",
-      "state_source": "default",
+      "state": "accepted",
+      "state_source": "label",
       "teacher_review": null,
       "labels": [
+        "✅ accepted",
         "submitted"
       ],
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-11-25T12:04:19Z",
-      "updated_at": "2026-11-25T12:04:31Z",
-      "issue_state": "OPEN"
+      "updated_at": "2026-12-12T14:23:37Z",
+      "issue_state": "CLOSED"
     },
     {
       "issue": 28,
@@ -1203,16 +1204,17 @@
         "number": 5,
         "url": "https://github.com/Wokzy/compiler-base-nsu-syspro/pull/5"
       },
-      "state": "open",
-      "state_source": "default",
+      "state": "accepted",
+      "state_source": "label",
       "teacher_review": null,
       "labels": [
+        "✅ accepted",
         "submitted"
       ],
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-11-23T16:58:02Z",
-      "updated_at": "2026-11-23T16:58:18Z",
+      "updated_at": "2026-12-12T14:41:42Z",
       "issue_state": "OPEN"
     },
     {
@@ -1229,17 +1231,18 @@
         "number": 5,
         "url": "https://github.com/bblcs/sysploc/pull/5"
       },
-      "state": "open",
-      "state_source": "default",
+      "state": "accepted",
+      "state_source": "label",
       "teacher_review": null,
       "labels": [
+        "✅ accepted",
         "submitted"
       ],
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-11-23T16:59:45Z",
-      "updated_at": "2026-11-23T17:12:42Z",
-      "issue_state": "OPEN"
+      "updated_at": "2026-12-12T14:44:17Z",
+      "issue_state": "CLOSED"
     },
     {
       "issue": 27,
@@ -1386,17 +1389,18 @@
         "number": 6,
         "url": "https://github.com/bblcs/sysploc/pull/6"
       },
-      "state": "open",
-      "state_source": "default",
+      "state": "accepted",
+      "state_source": "label",
       "teacher_review": null,
       "labels": [
+        "✅ accepted",
         "submitted"
       ],
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-12-07T15:54:50Z",
-      "updated_at": "2026-12-07T15:55:04Z",
-      "issue_state": "OPEN"
+      "updated_at": "2026-12-12T15:16:00Z",
+      "issue_state": "CLOSED"
     },
     {
       "issue": 44,
@@ -1454,7 +1458,7 @@
   "grid": {
     "kaban41k": {
       "g3": {
-        "state": "open",
+        "state": "accepted",
         "issue": 43,
         "pr_url": "https://github.com/Kaban41k/syspro-compiler/pull/6",
         "via_review": false
@@ -1486,13 +1490,13 @@
     },
     "bblcs": {
       "g4": {
-        "state": "open",
+        "state": "accepted",
         "issue": 49,
         "pr_url": "https://github.com/bblcs/sysploc/pull/6",
         "via_review": false
       },
       "g3": {
-        "state": "open",
+        "state": "accepted",
         "issue": 42,
         "pr_url": "https://github.com/bblcs/sysploc/pull/5",
         "via_review": false
@@ -1524,7 +1528,7 @@
     },
     "wokzy": {
       "g3": {
-        "state": "open",
+        "state": "accepted",
         "issue": 41,
         "pr_url": "https://github.com/Wokzy/compiler-base-nsu-syspro/pull/5",
         "via_review": false
@@ -1695,14 +1699,14 @@
         "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/1",
         "via_review": false
       },
-      "g1-parser": {
+      "g1-lexer": {
         "state": "accepted",
         "issue": 27,
         "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/3",
         "via": "g3",
         "via_review": false
       },
-      "g1-lexer": {
+      "g1-parser": {
         "state": "accepted",
         "issue": 27,
         "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/3",
