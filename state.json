@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T20:04:59+00:00",
+  "generated": "2026-12-13T07:11:32+00:00",
   "repo": "nsu-syspro/compiler-status",
   "nodes": [
     {
@@ -1073,17 +1073,18 @@
         "number": 3,
         "url": "https://github.com/EugeneKornev/compiler-base/pull/3"
       },
-      "state": "open",
-      "state_source": "default",
+      "state": "accepted",
+      "state_source": "label",
       "teacher_review": null,
       "labels": [
+        "✅ accepted",
         "submitted"
       ],
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-11-22T09:16:44Z",
-      "updated_at": "2026-11-22T09:16:57Z",
-      "issue_state": "OPEN"
+      "updated_at": "2026-12-13T05:19:53Z",
+      "issue_state": "CLOSED"
     },
     {
       "issue": 43,
@@ -1152,17 +1153,18 @@
         "number": 4,
         "url": "https://github.com/NekrodNIK/splc/pull/4"
       },
-      "state": "open",
-      "state_source": "default",
+      "state": "accepted",
+      "state_source": "label",
       "teacher_review": null,
       "labels": [
+        "✅ accepted",
         "submitted"
       ],
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-11-16T18:06:41Z",
-      "updated_at": "2026-11-16T18:06:55Z",
-      "issue_state": "OPEN"
+      "updated_at": "2026-12-13T06:02:51Z",
+      "issue_state": "CLOSED"
     },
     {
       "issue": 40,
@@ -1178,17 +1180,18 @@
         "number": 6,
         "url": "https://github.com/Trinity-142/syspro-compiler/pull/6"
       },
-      "state": "open",
-      "state_source": "default",
+      "state": "accepted",
+      "state_source": "label",
       "teacher_review": null,
       "labels": [
+        "✅ accepted",
         "submitted"
       ],
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-11-23T12:19:04Z",
-      "updated_at": "2026-11-23T12:19:16Z",
-      "issue_state": "OPEN"
+      "updated_at": "2026-12-13T07:02:41Z",
+      "issue_state": "CLOSED"
     },
     {
       "issue": 41,
@@ -1214,8 +1217,8 @@
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-11-23T16:58:02Z",
-      "updated_at": "2026-12-12T14:41:42Z",
-      "issue_state": "OPEN"
+      "updated_at": "2026-12-13T07:11:12Z",
+      "issue_state": "CLOSED"
     },
     {
       "issue": 42,
@@ -1285,17 +1288,18 @@
         "number": 4,
         "url": "https://github.com/mardaruin/nsu-syspro-compiler/pull/4"
       },
-      "state": "open",
-      "state_source": "default",
+      "state": "accepted",
+      "state_source": "label",
       "teacher_review": null,
       "labels": [
+        "✅ accepted",
         "submitted"
       ],
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-11-23T11:08:59Z",
-      "updated_at": "2026-11-23T11:09:14Z",
-      "issue_state": "OPEN"
+      "updated_at": "2026-12-13T06:27:25Z",
+      "issue_state": "CLOSED"
     },
     {
       "issue": 45,
@@ -1311,17 +1315,18 @@
         "number": 4,
         "url": "https://github.com/EugeneKornev/compiler-base/pull/4"
       },
-      "state": "open",
-      "state_source": "default",
+      "state": "accepted",
+      "state_source": "label",
       "teacher_review": null,
       "labels": [
+        "✅ accepted",
         "submitted"
       ],
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-12-06T10:24:37Z",
-      "updated_at": "2026-12-06T10:24:47Z",
-      "issue_state": "OPEN"
+      "updated_at": "2026-12-13T05:22:01Z",
+      "issue_state": "CLOSED"
     },
     {
       "issue": 48,
@@ -1337,17 +1342,18 @@
         "number": 5,
         "url": "https://github.com/NekrodNIK/splc/pull/5"
       },
-      "state": "open",
-      "state_source": "default",
+      "state": "accepted",
+      "state_source": "label",
       "teacher_review": null,
       "labels": [
+        "✅ accepted",
         "submitted"
       ],
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-12-07T13:35:11Z",
-      "updated_at": "2026-12-07T13:35:25Z",
-      "issue_state": "OPEN"
+      "updated_at": "2026-12-13T06:04:41Z",
+      "issue_state": "CLOSED"
     },
     {
       "issue": 47,
@@ -1363,17 +1369,18 @@
         "number": 7,
         "url": "https://github.com/Trinity-142/syspro-compiler/pull/7"
       },
-      "state": "open",
-      "state_source": "default",
+      "state": "accepted",
+      "state_source": "label",
       "teacher_review": null,
       "labels": [
+        "✅ accepted",
         "submitted"
       ],
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-12-07T11:20:01Z",
-      "updated_at": "2026-12-07T11:20:28Z",
-      "issue_state": "OPEN"
+      "updated_at": "2026-12-13T07:05:12Z",
+      "issue_state": "CLOSED"
     },
     {
       "issue": 49,
@@ -1416,17 +1423,18 @@
         "number": 4,
         "url": "https://github.com/bo1led-owl/spl-compiler/pull/4"
       },
-      "state": "open",
-      "state_source": "default",
+      "state": "accepted",
+      "state_source": "label",
       "teacher_review": null,
       "labels": [
+        "✅ accepted",
         "submitted"
       ],
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-11-30T13:56:47Z",
-      "updated_at": "2026-11-30T13:57:02Z",
-      "issue_state": "OPEN"
+      "updated_at": "2026-12-13T07:10:53Z",
+      "issue_state": "CLOSED"
     },
     {
       "issue": 46,
@@ -1442,17 +1450,18 @@
         "number": 4,
         "url": "https://github.com/mardaruin/nsu-syspro-compiler/pull/4"
       },
-      "state": "open",
-      "state_source": "default",
+      "state": "accepted",
+      "state_source": "label",
       "teacher_review": null,
       "labels": [
+        "✅ accepted",
         "submitted"
       ],
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-12-06T12:05:35Z",
-      "updated_at": "2026-12-06T12:05:48Z",
-      "issue_state": "OPEN"
+      "updated_at": "2026-12-13T06:27:29Z",
+      "issue_state": "CLOSED"
     }
   ],
   "grid": {
@@ -1561,13 +1570,13 @@
     "rostyanyandexlyceumcheeeeck": {},
     "eugenekornev": {
       "g4": {
-        "state": "open",
+        "state": "accepted",
         "issue": 45,
         "pr_url": "https://github.com/EugeneKornev/compiler-base/pull/4",
         "via_review": false
       },
       "g3": {
-        "state": "open",
+        "state": "accepted",
         "issue": 38,
         "pr_url": "https://github.com/EugeneKornev/compiler-base/pull/3",
         "via_review": false
@@ -1599,13 +1608,13 @@
     },
     "nekrodnik": {
       "g4": {
-        "state": "open",
+        "state": "accepted",
         "issue": 48,
         "pr_url": "https://github.com/NekrodNIK/splc/pull/5",
         "via_review": false
       },
       "g3": {
-        "state": "open",
+        "state": "accepted",
         "issue": 37,
         "pr_url": "https://github.com/NekrodNIK/splc/pull/4",
         "via_review": false
@@ -1630,21 +1639,21 @@
       },
       "g1-lexer": {
         "state": "accepted",
-        "issue": 29,
-        "pr_url": "https://github.com/NekrodNIK/splc/pull/3",
-        "via": "g2",
+        "issue": 48,
+        "pr_url": "https://github.com/NekrodNIK/splc/pull/5",
+        "via": "g4",
         "via_review": false
       }
     },
     "mardaruin": {
       "g4": {
-        "state": "open",
+        "state": "accepted",
         "issue": 46,
         "pr_url": "https://github.com/mardaruin/nsu-syspro-compiler/pull/4",
         "via_review": false
       },
       "g3": {
-        "state": "open",
+        "state": "accepted",
         "issue": 39,
         "pr_url": "https://github.com/mardaruin/nsu-syspro-compiler/pull/4",
         "via_review": false
@@ -1676,7 +1685,7 @@
     },
     "bo1led-owl": {
       "g4": {
-        "state": "open",
+        "state": "accepted",
         "issue": 44,
         "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/4",
         "via_review": false
@@ -1701,28 +1710,28 @@
       },
       "g1-lexer": {
         "state": "accepted",
-        "issue": 27,
-        "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/3",
-        "via": "g3",
+        "issue": 44,
+        "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/4",
+        "via": "g4",
         "via_review": false
       },
       "g1-parser": {
         "state": "accepted",
-        "issue": 27,
-        "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/3",
-        "via": "g3",
+        "issue": 44,
+        "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/4",
+        "via": "g4",
         "via_review": false
       }
     },
     "trinity-142": {
       "g4": {
-        "state": "open",
+        "state": "accepted",
         "issue": 47,
         "pr_url": "https://github.com/Trinity-142/syspro-compiler/pull/7",
         "via_review": false
       },
       "g3": {
-        "state": "open",
+        "state": "accepted",
         "issue": 40,
         "pr_url": "https://github.com/Trinity-142/syspro-compiler/pull/6",
         "via_review": false
