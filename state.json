@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T20:03:35+00:00",
+  "generated": "2026-12-17T20:04:13+00:00",
   "repo": "nsu-syspro/compiler-status",
   "nodes": [
     {
@@ -1383,6 +1383,33 @@
       "issue_state": "CLOSED"
     },
     {
+      "issue": 50,
+      "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/50",
+      "issue_title": "Submission: grammar 4",
+      "author": "Wokzy",
+      "student": "Ершов Егор Алексеевич",
+      "node": "g4",
+      "node_valid": true,
+      "pr": {
+        "owner": "Wokzy",
+        "repo": "compiler-base-nsu-syspro",
+        "number": 6,
+        "url": "https://github.com/Wokzy/compiler-base-nsu-syspro/pull/6"
+      },
+      "state": "open",
+      "state_source": "default",
+      "teacher_review": null,
+      "labels": [
+        "submitted",
+        "needs-triage"
+      ],
+      "identity_ok": true,
+      "problems": [],
+      "created_at": "2026-12-17T16:30:38Z",
+      "updated_at": "2026-12-17T16:30:52Z",
+      "issue_state": "OPEN"
+    },
+    {
       "issue": 49,
       "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/49",
       "issue_title": "Submission: g4",
@@ -1536,6 +1563,12 @@
       }
     },
     "wokzy": {
+      "g4": {
+        "state": "open",
+        "issue": 50,
+        "pr_url": "https://github.com/Wokzy/compiler-base-nsu-syspro/pull/6",
+        "via_review": false
+      },
       "g3": {
         "state": "accepted",
         "issue": 41,
