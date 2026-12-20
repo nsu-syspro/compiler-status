@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T20:04:04+00:00",
+  "generated": "2026-12-20T20:04:34+00:00",
   "repo": "nsu-syspro/compiler-status",
   "nodes": [
     {
@@ -1167,6 +1167,32 @@
       "issue_state": "CLOSED"
     },
     {
+      "issue": 55,
+      "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/55",
+      "issue_title": "Submission: grammar 3",
+      "author": "RostyanYandexLyceumCheeeeck",
+      "student": "Загитов Ростислав Исмагилович",
+      "node": "g3",
+      "node_valid": true,
+      "pr": {
+        "owner": "RostyanYandexLyceumCheeeeck",
+        "repo": "syspro-compiler",
+        "number": 6,
+        "url": "https://github.com/RostyanYandexLyceumCheeeeck/syspro-compiler/pull/6"
+      },
+      "state": "open",
+      "state_source": "default",
+      "teacher_review": null,
+      "labels": [
+        "submitted"
+      ],
+      "identity_ok": true,
+      "problems": [],
+      "created_at": "2026-12-20T18:55:45Z",
+      "updated_at": "2026-12-20T18:57:49Z",
+      "issue_state": "OPEN"
+    },
+    {
       "issue": 40,
       "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/40",
       "issue_title": "Submission: Grammar 3",
@@ -1300,6 +1326,32 @@
       "created_at": "2026-11-23T11:08:59Z",
       "updated_at": "2026-12-13T06:27:25Z",
       "issue_state": "CLOSED"
+    },
+    {
+      "issue": 52,
+      "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/52",
+      "issue_title": "Submission: grammar 3",
+      "author": "whiteevilbro",
+      "student": "Яковлев Максим Витальевич",
+      "node": "g3",
+      "node_valid": true,
+      "pr": {
+        "owner": "whiteevilbro",
+        "repo": "compiler-sysprolang",
+        "number": 3,
+        "url": "https://github.com/whiteevilbro/compiler-sysprolang/pull/3"
+      },
+      "state": "open",
+      "state_source": "default",
+      "teacher_review": null,
+      "labels": [
+        "submitted"
+      ],
+      "identity_ok": true,
+      "problems": [],
+      "created_at": "2026-12-20T09:14:16Z",
+      "updated_at": "2026-12-20T09:14:32Z",
+      "issue_state": "OPEN"
     },
     {
       "issue": 45,
@@ -1515,6 +1567,58 @@
       "created_at": "2026-12-06T12:05:35Z",
       "updated_at": "2026-12-13T06:27:29Z",
       "issue_state": "CLOSED"
+    },
+    {
+      "issue": 54,
+      "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/54",
+      "issue_title": "Submission: Grammar 5",
+      "author": "EugeneKornev",
+      "student": "Корнев Евгений Георгиевич",
+      "node": "g5",
+      "node_valid": true,
+      "pr": {
+        "owner": "EugeneKornev",
+        "repo": "compiler-base",
+        "number": 5,
+        "url": "https://github.com/EugeneKornev/compiler-base/pull/5"
+      },
+      "state": "open",
+      "state_source": "default",
+      "teacher_review": null,
+      "labels": [
+        "submitted"
+      ],
+      "identity_ok": true,
+      "problems": [],
+      "created_at": "2026-12-20T11:36:12Z",
+      "updated_at": "2026-12-20T11:36:28Z",
+      "issue_state": "OPEN"
+    },
+    {
+      "issue": 53,
+      "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/53",
+      "issue_title": "Submission: g5",
+      "author": "bo1led-owl",
+      "student": "Совцов Илья Дмитриевич",
+      "node": "g5",
+      "node_valid": true,
+      "pr": {
+        "owner": "bo1led-owl",
+        "repo": "spl-compiler",
+        "number": 5,
+        "url": "https://github.com/bo1led-owl/spl-compiler/pull/5"
+      },
+      "state": "open",
+      "state_source": "default",
+      "teacher_review": null,
+      "labels": [
+        "submitted"
+      ],
+      "identity_ok": true,
+      "problems": [],
+      "created_at": "2026-12-20T10:50:05Z",
+      "updated_at": "2026-12-20T10:50:22Z",
+      "issue_state": "OPEN"
     }
   ],
   "grid": {
@@ -1632,8 +1736,21 @@
         "via_review": false
       }
     },
-    "rostyanyandexlyceumcheeeeck": {},
+    "rostyanyandexlyceumcheeeeck": {
+      "g3": {
+        "state": "open",
+        "issue": 55,
+        "pr_url": "https://github.com/RostyanYandexLyceumCheeeeck/syspro-compiler/pull/6",
+        "via_review": false
+      }
+    },
     "eugenekornev": {
+      "g5": {
+        "state": "open",
+        "issue": 54,
+        "pr_url": "https://github.com/EugeneKornev/compiler-base/pull/5",
+        "via_review": false
+      },
       "g4": {
         "state": "accepted",
         "issue": 45,
@@ -1749,6 +1866,12 @@
       }
     },
     "bo1led-owl": {
+      "g5": {
+        "state": "open",
+        "issue": 53,
+        "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/5",
+        "via_review": false
+      },
       "g4": {
         "state": "accepted",
         "issue": 44,
@@ -1827,6 +1950,12 @@
       }
     },
     "whiteevilbro": {
+      "g3": {
+        "state": "open",
+        "issue": 52,
+        "pr_url": "https://github.com/whiteevilbro/compiler-sysprolang/pull/3",
+        "via_review": false
+      },
       "g2": {
         "state": "accepted",
         "issue": 34,
