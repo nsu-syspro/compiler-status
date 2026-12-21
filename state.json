@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T20:04:34+00:00",
+  "generated": "2026-12-21T20:04:39+00:00",
   "repo": "nsu-syspro/compiler-status",
   "nodes": [
     {
@@ -1619,6 +1619,32 @@
       "created_at": "2026-12-20T10:50:05Z",
       "updated_at": "2026-12-20T10:50:22Z",
       "issue_state": "OPEN"
+    },
+    {
+      "issue": 56,
+      "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/56",
+      "issue_title": "Submission: Grammar 5",
+      "author": "mardaruin",
+      "student": "Рудометова Марина Сергеевна",
+      "node": "g5",
+      "node_valid": true,
+      "pr": {
+        "owner": "mardaruin",
+        "repo": "nsu-syspro-compiler",
+        "number": 4,
+        "url": "https://github.com/mardaruin/nsu-syspro-compiler/pull/4"
+      },
+      "state": "open",
+      "state_source": "default",
+      "teacher_review": "APPROVED",
+      "labels": [
+        "submitted"
+      ],
+      "identity_ok": true,
+      "problems": [],
+      "created_at": "2026-12-21T07:27:58Z",
+      "updated_at": "2026-12-21T07:28:15Z",
+      "issue_state": "OPEN"
     }
   ],
   "grid": {
@@ -1828,6 +1854,12 @@
       }
     },
     "mardaruin": {
+      "g5": {
+        "state": "open",
+        "issue": 56,
+        "pr_url": "https://github.com/mardaruin/nsu-syspro-compiler/pull/4",
+        "via_review": false
+      },
       "g4": {
         "state": "accepted",
         "issue": 46,
@@ -1896,14 +1928,14 @@
         "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/1",
         "via_review": false
       },
-      "g1-parser": {
+      "g1-lexer": {
         "state": "accepted",
         "issue": 44,
         "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/4",
         "via": "g4",
         "via_review": false
       },
-      "g1-lexer": {
+      "g1-parser": {
         "state": "accepted",
         "issue": 44,
         "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/4",
