@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T20:04:39+00:00",
+  "generated": "2026-12-22T03:57:32+00:00",
   "repo": "nsu-syspro/compiler-status",
   "nodes": [
     {
@@ -1180,16 +1180,17 @@
         "number": 6,
         "url": "https://github.com/RostyanYandexLyceumCheeeeck/syspro-compiler/pull/6"
       },
-      "state": "open",
-      "state_source": "default",
+      "state": "changes-requested",
+      "state_source": "label",
       "teacher_review": null,
       "labels": [
+        "🔴 changes-requested",
         "submitted"
       ],
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-12-20T18:55:45Z",
-      "updated_at": "2026-12-20T18:57:49Z",
+      "updated_at": "2026-12-22T03:54:52Z",
       "issue_state": "OPEN"
     },
     {
@@ -1474,18 +1475,18 @@
         "number": 6,
         "url": "https://github.com/Wokzy/compiler-base-nsu-syspro/pull/6"
       },
-      "state": "open",
-      "state_source": "default",
+      "state": "accepted",
+      "state_source": "label",
       "teacher_review": null,
       "labels": [
-        "submitted",
-        "needs-triage"
+        "✅ accepted",
+        "submitted"
       ],
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-12-17T16:30:38Z",
-      "updated_at": "2026-12-17T16:30:52Z",
-      "issue_state": "OPEN"
+      "updated_at": "2026-12-22T03:51:13Z",
+      "issue_state": "CLOSED"
     },
     {
       "issue": 49,
@@ -1726,7 +1727,7 @@
     },
     "wokzy": {
       "g4": {
-        "state": "open",
+        "state": "accepted",
         "issue": 50,
         "pr_url": "https://github.com/Wokzy/compiler-base-nsu-syspro/pull/6",
         "via_review": false
@@ -1764,7 +1765,7 @@
     },
     "rostyanyandexlyceumcheeeeck": {
       "g3": {
-        "state": "open",
+        "state": "changes-requested",
         "issue": 55,
         "pr_url": "https://github.com/RostyanYandexLyceumCheeeeck/syspro-compiler/pull/6",
         "via_review": false
@@ -1928,14 +1929,14 @@
         "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/1",
         "via_review": false
       },
-      "g1-lexer": {
+      "g1-parser": {
         "state": "accepted",
         "issue": 44,
         "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/4",
         "via": "g4",
         "via_review": false
       },
-      "g1-parser": {
+      "g1-lexer": {
         "state": "accepted",
         "issue": 44,
         "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/4",
