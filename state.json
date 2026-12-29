@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T20:04:06+00:00",
+  "generated": "2026-12-29T20:04:38+00:00",
   "repo": "nsu-syspro/compiler-status",
   "nodes": [
     {
@@ -1596,6 +1596,58 @@
       "issue_state": "OPEN"
     },
     {
+      "issue": 58,
+      "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/58",
+      "issue_title": "Submission: grammar 5",
+      "author": "Kaban41k",
+      "student": "Анищенко Александр Игоревич",
+      "node": "g5",
+      "node_valid": true,
+      "pr": {
+        "owner": "Kaban41k",
+        "repo": "syspro-compiler",
+        "number": 8,
+        "url": "https://github.com/Kaban41k/syspro-compiler/pull/8"
+      },
+      "state": "open",
+      "state_source": "default",
+      "teacher_review": null,
+      "labels": [
+        "submitted"
+      ],
+      "identity_ok": true,
+      "problems": [],
+      "created_at": "2026-12-29T14:32:46Z",
+      "updated_at": "2026-12-29T14:33:02Z",
+      "issue_state": "OPEN"
+    },
+    {
+      "issue": 59,
+      "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/59",
+      "issue_title": "Submission: grammar 5",
+      "author": "NekrodNIK",
+      "student": "Попов Никита Андреевич",
+      "node": "g5",
+      "node_valid": true,
+      "pr": {
+        "owner": "NekrodNIK",
+        "repo": "splc",
+        "number": 6,
+        "url": "https://github.com/NekrodNIK/splc/pull/6"
+      },
+      "state": "open",
+      "state_source": "default",
+      "teacher_review": null,
+      "labels": [
+        "submitted"
+      ],
+      "identity_ok": true,
+      "problems": [],
+      "created_at": "2026-12-29T17:38:27Z",
+      "updated_at": "2026-12-29T17:38:42Z",
+      "issue_state": "OPEN"
+    },
+    {
       "issue": 57,
       "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/57",
       "issue_title": "Submission: Grammar 5",
@@ -1676,6 +1728,12 @@
   ],
   "grid": {
     "kaban41k": {
+      "g5": {
+        "state": "open",
+        "issue": 58,
+        "pr_url": "https://github.com/Kaban41k/syspro-compiler/pull/8",
+        "via_review": false
+      },
       "g4": {
         "state": "open",
         "issue": 51,
@@ -1842,6 +1900,12 @@
       }
     },
     "nekrodnik": {
+      "g5": {
+        "state": "open",
+        "issue": 59,
+        "pr_url": "https://github.com/NekrodNIK/splc/pull/6",
+        "via_review": false
+      },
       "g4": {
         "state": "accepted",
         "issue": 48,
