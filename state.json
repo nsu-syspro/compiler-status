@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T17:42:02+00:00",
+  "generated": "2026-12-30T20:04:42+00:00",
   "repo": "nsu-syspro/compiler-status",
   "nodes": [
     {
@@ -1474,21 +1474,21 @@
         "number": 3,
         "url": "https://github.com/whiteevilbro/compiler-sysprolang/pull/3"
       },
-      "state": "changes-requested",
+      "state": "accepted",
       "state_source": "label",
       "teacher_review": null,
       "labels": [
-        "🔴 changes-requested",
+        "✅ accepted",
         "submitted"
       ],
-      "label_applied_at": "2026-12-30T15:18:13Z",
-      "head_committed_at": "2026-12-20T09:13:14Z",
+      "label_applied_at": null,
+      "head_committed_at": null,
       "stale_changes_requested": false,
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-12-20T09:14:16Z",
-      "updated_at": "2026-12-30T15:18:13Z",
-      "issue_state": "OPEN"
+      "updated_at": "2026-12-30T19:28:24Z",
+      "issue_state": "CLOSED"
     },
     {
       "issue": 45,
@@ -1728,6 +1728,36 @@
       "created_at": "2026-12-06T12:05:35Z",
       "updated_at": "2026-12-13T06:27:29Z",
       "issue_state": "CLOSED"
+    },
+    {
+      "issue": 60,
+      "issue_url": "https://github.com/nsu-syspro/compiler-status/issues/60",
+      "issue_title": "Submission: grammar 4",
+      "author": "whiteevilbro",
+      "student": "Яковлев Максим Витальевич",
+      "node": "g4",
+      "node_valid": true,
+      "pr": {
+        "owner": "whiteevilbro",
+        "repo": "compiler-sysprolang",
+        "number": 4,
+        "url": "https://github.com/whiteevilbro/compiler-sysprolang/pull/4"
+      },
+      "state": "open",
+      "state_source": "default",
+      "teacher_review": null,
+      "labels": [
+        "submitted",
+        "needs-triage"
+      ],
+      "label_applied_at": null,
+      "head_committed_at": null,
+      "stale_changes_requested": false,
+      "identity_ok": true,
+      "problems": [],
+      "created_at": "2026-12-30T18:24:37Z",
+      "updated_at": "2026-12-30T18:25:00Z",
+      "issue_state": "OPEN"
     },
     {
       "issue": 54,
@@ -2058,14 +2088,14 @@
         "via_review": false,
         "stale_changes_requested": false
       },
-      "g1-lexer": {
+      "g1-parser": {
         "state": "accepted",
         "issue": 55,
         "pr_url": "https://github.com/RostyanYandexLyceumCheeeeck/syspro-compiler/pull/6",
         "via": "g3",
         "via_review": false
       },
-      "g1-codegen": {
+      "g1-lexer": {
         "state": "accepted",
         "issue": 55,
         "pr_url": "https://github.com/RostyanYandexLyceumCheeeeck/syspro-compiler/pull/6",
@@ -2079,7 +2109,7 @@
         "via": "g3",
         "via_review": false
       },
-      "g1-parser": {
+      "g1-codegen": {
         "state": "accepted",
         "issue": 55,
         "pr_url": "https://github.com/RostyanYandexLyceumCheeeeck/syspro-compiler/pull/6",
@@ -2276,14 +2306,14 @@
         "via_review": false,
         "stale_changes_requested": false
       },
-      "g1-lexer": {
+      "g1-parser": {
         "state": "accepted",
         "issue": 53,
         "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/5",
         "via": "g5",
         "via_review": false
       },
-      "g1-parser": {
+      "g1-lexer": {
         "state": "accepted",
         "issue": 53,
         "pr_url": "https://github.com/bo1led-owl/spl-compiler/pull/5",
@@ -2343,8 +2373,15 @@
       }
     },
     "whiteevilbro": {
+      "g4": {
+        "state": "open",
+        "issue": 60,
+        "pr_url": "https://github.com/whiteevilbro/compiler-sysprolang/pull/4",
+        "via_review": false,
+        "stale_changes_requested": false
+      },
       "g3": {
-        "state": "changes-requested",
+        "state": "accepted",
         "issue": 52,
         "pr_url": "https://github.com/whiteevilbro/compiler-sysprolang/pull/3",
         "via_review": false,
@@ -2373,9 +2410,9 @@
       },
       "g1-lexer": {
         "state": "accepted",
-        "issue": 34,
-        "pr_url": "https://github.com/whiteevilbro/compiler-sysprolang/pull/2",
-        "via": "g2",
+        "issue": 52,
+        "pr_url": "https://github.com/whiteevilbro/compiler-sysprolang/pull/3",
+        "via": "g3",
         "via_review": false
       }
     }
