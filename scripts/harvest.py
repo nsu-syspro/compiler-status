@@ -23,6 +23,12 @@ State precedence: explicit decision label (✅ accepted / 🔴 changes-requested
 > latest teacher PR review (CHANGES_REQUESTED, or COMMENTED containing
 `suggestion` blocks) > open. The review-derived state is recorded with
 state_source="teacher-review" for transparency.
+
+A `changes-requested` decision whose linked PR head commit postdates the
+decision (latest redo-label application, or the teacher review that derived it)
+is stale: new commits arrived, so the milestone is reported as `open` (under
+review) with `stale_changes_requested: true`.
+
 Also emits a derived per-(student,node) status map for the grid.
 """
 import json
@@ -83,37 +89,82 @@ def pick_state(labels: list[str]) -> str:
     return "open"
 
 
-def teacher_review_state(pr: dict | None, token: str | None) -> tuple[str, str | None]:
-    """Latest teacher-authored review on a PR -> (derived state, raw review state).
+def teacher_review_state(pr: dict | None, token: str | None
+                         ) -> tuple[str, str | None, str | None]:
+    """Latest teacher-authored review on a PR -> (derived state, raw state, at).
 
-    Returns ("", None) when there is nothing to derive from.
+    Returns ("", None, None) when there is nothing to derive from.
     Mapping:
       CHANGES_REQUESTED                     -> changes-requested
       COMMENTED with ```suggestion blocks   -> changes-requested
       APPROVED / COMMENTED (no suggestions) -> nothing (label decides)
     """
     if pr is None or not token:
-        return "", None
+        return "", None, None
     import subprocess
 
     r = subprocess.run(
         ["gh", "api",
          f"repos/{pr['owner']}/{pr['repo']}/pulls/{pr['number']}/reviews",
-         "--jq", f"[.[] | select(.user.login == \"{TEACHER_REVIEWER}\")] | last | {{state: .state, body: .body}}"],
+         "--jq", f"[.[] | select(.user.login == \"{TEACHER_REVIEWER}\")] | last | {{state: .state, body: .body, at: .submitted_at}}"],
         capture_output=True, text=True,
         env={**os.environ, "GH_TOKEN": token},
     )
     if r.returncode != 0 or not r.stdout.strip():
-        return "", None
+        return "", None, None
     review = json.loads(r.stdout)
     if not review:
-        return "", None
+        return "", None, None
     state = review.get("state", "")
+    at = review.get("at")
     if state == "CHANGES_REQUESTED":
-        return "changes-requested", state
+        return "changes-requested", state, at
     if state == "COMMENTED" and "```suggestion" in (review.get("body") or ""):
-        return "changes-requested", state
-    return "", state
+        return "changes-requested", state, at
+    return "", state, at
+
+
+def _gh_api(token: str, path: str, jq: str):
+    """Run `gh api <path> --jq <jq>`; return stripped stdout or None on error."""
+    import subprocess
+    r = subprocess.run(["gh", "api", path, "--jq", jq],
+                       capture_output=True, text=True,
+                       env={**os.environ, "GH_TOKEN": token})
+    return r.stdout.strip() if r.returncode == 0 else None
+
+
+def label_applied_at(token: str, repo: str, issue_number: int, label: str):
+    """Latest ISO8601 time `label` was applied to the issue, or None.
+
+    Reads the issue timeline so a *re-application* of the label (remove + re-add)
+    refreshes the timestamp. Any API error returns None: harvesting then falls
+    back to the label-only state."""
+    import subprocess
+    r = subprocess.run(
+        ["gh", "api", "--paginate", "--slurp",
+         f"repos/{repo}/issues/{issue_number}/timeline"],
+        capture_output=True, text=True, env={**os.environ, "GH_TOKEN": token})
+    if r.returncode != 0 or not r.stdout.strip():
+        return None
+    try:
+        pages = json.loads(r.stdout)
+    except json.JSONDecodeError:
+        return None
+    times = [e.get("created_at")
+             for page in pages for e in page
+             if e.get("event") == "labeled"
+             and (e.get("label") or {}).get("name") == label]
+    times = [t for t in times if t]
+    return max(times) if times else None
+
+
+def pr_head_committed_at(token: str, owner: str, repo: str, number: int):
+    """Committer date (ISO8601) of the linked PR's head commit, or None."""
+    sha = _gh_api(token, f"repos/{owner}/{repo}/pulls/{number}", ".head.sha // empty")
+    if not sha:
+        return None
+    return _gh_api(token, f"repos/{owner}/{repo}/commits/{sha}",
+                   ".commit.committer.date // empty")
 
 
 def load_students(path: Path) -> dict:
@@ -195,12 +246,31 @@ def main() -> int:
 
         labels = [l["name"] if isinstance(l, dict) else l for l in issue.get("labels", [])]
         label_state = pick_state(labels)
-        derived, review_raw = ("", None)
+        derived, review_raw, review_at = ("", None, None)
         if label_state == "open":
-            derived, review_raw = teacher_review_state(
+            derived, review_raw, review_at = teacher_review_state(
                 {"owner": pr[0], "repo": pr[1], "number": pr[2]} if pr else None,
                 token,
             )
+
+        # The red decision snapshots the reviewed head. If the student pushed new
+        # commits to the PR afterwards, the decision is stale and the milestone
+        # is really under review again -> surface it as `open` (yellow).
+        decision = label_state if label_state != "open" else (derived or "open")
+        label_at = head_at = None
+        stale_redo = False
+        if decision == "changes-requested" and token and pr is not None:
+            head_at = pr_head_committed_at(token, *pr)
+            if label_state == "changes-requested":
+                decided_at = label_applied_at(token, REPO, issue["number"],
+                                              LABEL_REDO)
+                label_at = decided_at
+            else:  # derived from the teacher's PR review
+                decided_at = review_at
+            if decided_at and head_at and head_at > decided_at:
+                decision = "open"
+                stale_redo = True
+
         submissions.append({
             "issue": issue["number"],
             "issue_url": issue["url"],
@@ -211,11 +281,14 @@ def main() -> int:
             "node_valid": node is not None,
             "pr": {"owner": pr[0], "repo": pr[1], "number": pr[2],
                    "url": pr_raw} if pr else None,
-            "state": label_state if label_state != "open" else (derived or "open"),
+            "state": decision,
             "state_source": "label" if label_state != "open" else
                             ("teacher-review" if derived else "default"),
             "teacher_review": review_raw,
             "labels": labels,
+            "label_applied_at": label_at,
+            "head_committed_at": head_at,
+            "stale_changes_requested": stale_redo,
             "identity_ok": not problems,
             "problems": problems,
             "created_at": issue.get("createdAt"),
@@ -245,6 +318,7 @@ def main() -> int:
         cand = {"state": s["state"], "issue": s["issue"],
                 "pr_url": s["pr"]["url"] if s["pr"] else None,
                 "via_review": s.get("state_source") == "teacher-review",
+                "stale_changes_requested": s.get("stale_changes_requested", False),
                 "_rank": (rank[s["state"]],
                           1 if s["issue_state"] == "OPEN" else 0,
                           s["issue"])}
