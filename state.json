@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T20:04:42+00:00",
+  "generated": "2026-12-31T20:04:13+00:00",
   "repo": "nsu-syspro/compiler-status",
   "nodes": [
     {
@@ -1743,12 +1743,12 @@
         "number": 4,
         "url": "https://github.com/whiteevilbro/compiler-sysprolang/pull/4"
       },
-      "state": "open",
-      "state_source": "default",
+      "state": "accepted",
+      "state_source": "label",
       "teacher_review": null,
       "labels": [
-        "submitted",
-        "needs-triage"
+        "✅ accepted",
+        "submitted"
       ],
       "label_applied_at": null,
       "head_committed_at": null,
@@ -1756,8 +1756,8 @@
       "identity_ok": true,
       "problems": [],
       "created_at": "2026-12-30T18:24:37Z",
-      "updated_at": "2026-12-30T18:25:00Z",
-      "issue_state": "OPEN"
+      "updated_at": "2026-12-31T15:25:17Z",
+      "issue_state": "CLOSED"
     },
     {
       "issue": 54,
@@ -2088,6 +2088,13 @@
         "via_review": false,
         "stale_changes_requested": false
       },
+      "g1-codegen": {
+        "state": "accepted",
+        "issue": 55,
+        "pr_url": "https://github.com/RostyanYandexLyceumCheeeeck/syspro-compiler/pull/6",
+        "via": "g3",
+        "via_review": false
+      },
       "g1-parser": {
         "state": "accepted",
         "issue": 55,
@@ -2103,13 +2110,6 @@
         "via_review": false
       },
       "g2": {
-        "state": "accepted",
-        "issue": 55,
-        "pr_url": "https://github.com/RostyanYandexLyceumCheeeeck/syspro-compiler/pull/6",
-        "via": "g3",
-        "via_review": false
-      },
-      "g1-codegen": {
         "state": "accepted",
         "issue": 55,
         "pr_url": "https://github.com/RostyanYandexLyceumCheeeeck/syspro-compiler/pull/6",
@@ -2374,7 +2374,7 @@
     },
     "whiteevilbro": {
       "g4": {
-        "state": "open",
+        "state": "accepted",
         "issue": 60,
         "pr_url": "https://github.com/whiteevilbro/compiler-sysprolang/pull/4",
         "via_review": false,
@@ -2410,9 +2410,9 @@
       },
       "g1-lexer": {
         "state": "accepted",
-        "issue": 52,
-        "pr_url": "https://github.com/whiteevilbro/compiler-sysprolang/pull/3",
-        "via": "g3",
+        "issue": 60,
+        "pr_url": "https://github.com/whiteevilbro/compiler-sysprolang/pull/4",
+        "via": "g4",
         "via_review": false
       }
     }
