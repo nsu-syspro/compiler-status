@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T20:04:13+00:00",
+  "generated": "2027-01-01T20:04:17+00:00",
   "repo": "nsu-syspro/compiler-status",
   "nodes": [
     {
@@ -2088,14 +2088,7 @@
         "via_review": false,
         "stale_changes_requested": false
       },
-      "g1-codegen": {
-        "state": "accepted",
-        "issue": 55,
-        "pr_url": "https://github.com/RostyanYandexLyceumCheeeeck/syspro-compiler/pull/6",
-        "via": "g3",
-        "via_review": false
-      },
-      "g1-parser": {
+      "g2": {
         "state": "accepted",
         "issue": 55,
         "pr_url": "https://github.com/RostyanYandexLyceumCheeeeck/syspro-compiler/pull/6",
@@ -2109,7 +2102,14 @@
         "via": "g3",
         "via_review": false
       },
-      "g2": {
+      "g1-parser": {
+        "state": "accepted",
+        "issue": 55,
+        "pr_url": "https://github.com/RostyanYandexLyceumCheeeeck/syspro-compiler/pull/6",
+        "via": "g3",
+        "via_review": false
+      },
+      "g1-codegen": {
         "state": "accepted",
         "issue": 55,
         "pr_url": "https://github.com/RostyanYandexLyceumCheeeeck/syspro-compiler/pull/6",
